@@ -71,7 +71,7 @@ Click Manage Safe, then choose Deposit & Borrow, deposit all the borrowed ETH (o
 
 _Note: You can also mint RAI using DefiSaver and may be eligible to receive an airdrop if/when they announce a token._
 
-Now go to the Uniswap V3 RAI/DAI pool, https://app.uniswap.org/#/add/0x03ab458634910aad20ef5f1c8ee96f1d6ac54919 and deposit your borrowed RAI into the RAI/DAI pool in equal amounts. You will now start earning FLX rewards as long as your range covers both the RAI market price and the RAI redemption price, if one falls outside of the range, you will not earn FLX rewards.
+Now go to the Uniswap V3 RAI/DAI pool, https://app.uniswap.org/#/add/0x03ab458634910aad20ef5f1c8ee96f1d6ac54919 and deposit your borrowed RAI into the RAI/DAI pool in equal amounts. You will now start earning FLX rewards as long as your range covers both the RAI market price and the RAI redemption price, if one falls outside of the range, you will no longer be earning FLX rewards.
 
 ![](https://raw.githubusercontent.com/Agent-m7/agent/main/univ3.jpg)
 
