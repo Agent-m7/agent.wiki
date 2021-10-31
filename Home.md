@@ -46,7 +46,7 @@ TLDR, we will be doing the below actions, you can read through if you need furth
 * Lend USDC on AAVE 
 * Borrow RAI on AAVE 
 * Supply the borrowed RAI on Fuse 
-* Borrow ETH from Fuse 
+* Borrow ETH on Fuse 
 * Mint RAI on Reflexer using your borrowed ETH, take the minted RAI to LP on Uni V3 RAI/DAI pool
 
 The rates here are very variable, both with regards to lending/borrowing rates, how tight you prefer to be with your liquidation ratios and how active you will be with managing your Uni V3 position.
