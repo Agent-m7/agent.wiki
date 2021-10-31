@@ -34,7 +34,7 @@ Click deposit, connect your wallet and deposit your RAI.
 
 **Deposit & borrow rates on Fuse:** As of writing, there is no liquidity in Fuse pool 64, so rates will move as you deposit and borrow. I estimate about 3%-5% net borrowing cost.
 
-**Deposit rate on Idle:** 3.9% lending rate + 4~% Idle rewards + 14~% FLX rewards
+**Deposit rate on Idle:** 3.9% RAI yield + 4~% Idle rewards + 14~% FLX rewards
 
 **Overall:** Assuming you will use 50-60% of your borrowing power on Fuse, that’s on average 35-40% of your total DeFi token capital, so the net APY comes down to 6-7% of your capital. This is very attractive for your useless governance tokens considering you get 0.22% for UNI tokens on Compound.
 You can sell the earned FLX rewards (tip: don’t, Vitalik also holds FLX), or stake them in the Uni V2 ETH/FLX pool for an additional 40% on the farmed FLX rewards.
