@@ -43,11 +43,11 @@ You can sell the earned FLX rewards (tip: don’t, Vitalik also holds FLX), or s
 
 TLDR, we will be doing the below actions, you can read through if you need further explanation.
 
-* Lend USDC on AAVE (get 31% deposit interest + 1.81% AAVE rewards)
-* Borrow RAI on AAVE (pay 3.28% borrow interest + get 8% FLX rewards)
-* Supply the borrowed RAI on Fuse (get 1.3% deposit interest)
-* Borrow ETH from Fuse (expected borrow cost 2-5%)
-* Mint RAI on Reflexer using your borrowed ETH, take the minted RAI to LP on Uni V3 RAI/DAI pool (earn 25-40% FLX rewards + trading fees)
+* Lend USDC on AAVE 
+* Borrow RAI on AAVE 
+* Supply the borrowed RAI on Fuse 
+* Borrow ETH from Fuse 
+* Mint RAI on Reflexer using your borrowed ETH, take the minted RAI to LP on Uni V3 RAI/DAI pool
 
 The rates here are very variable, both with regards to lending/borrowing rates, how tight you prefer to be with your liquidation ratios and how active you will be with managing your Uni V3 position.
 
