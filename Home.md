@@ -1,6 +1,6 @@
 # Obey the Money God 🗿 earn FLX for your hardwork
 
-Let’s go over two different scenarios, a simple one and a more complex one, where you can earn yield on your DeFi governance tokens or on your pegged stables such as USDC in case you are not keeping your stable allocation in RAI.
+Let’s go over two different scenarios, a simple one and a more complex one, where you can earn yield on your DeFi governance tokens or on your pegged stables such as USDC [in case you are not keeping your stable allocation in RAI].
 
 ## A. Simple option: put your useless governance tokens to work
 
