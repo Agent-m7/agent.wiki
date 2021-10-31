@@ -32,7 +32,7 @@ Click deposit, connect your wallet and deposit your RAI.
 
 **Here is a summary of the yields you will be earning:**
 
-**Deposit & borrow rates on Fuse:** As of writing, there is no liquidity in this pool, so rates will move as you deposit and borrow. I estimate about 3%-5% net borrowing cost.
+**Deposit & borrow rates on Fuse:** As of writing, there is no liquidity in Fuse pool 64, so rates will move as you deposit and borrow. I estimate about 3%-5% net borrowing cost.
 
 **Deposit rate on Idle:** 3.9% lending rate + 4~% Idle rewards + 14~% FLX rewards
 
