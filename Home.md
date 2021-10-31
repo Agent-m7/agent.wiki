@@ -90,6 +90,7 @@ RAI borrowers on AAVE get their share of 10 FLX/per day, which is 4.0-4.5% APR.
 You also earn trading fees however these are too small to consider for now.
 
 **Overall:** You will earn around 20-25% APR on your USDC depending on the variable rates and the price of the farmed FLX.
+
 You can later on sell the earned FLX rewards (tip: don’t, Vitalik also holds FLX), or stake them in the Uni V2 ETH/FLX pool for an additional 40% on the farmed FLX. 
 
 
